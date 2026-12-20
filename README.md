@@ -607,7 +607,7 @@ The product will evolve through student feedback, verified organizer participati
 
 ---
 
-**UPGRADE — built by TECHLURA.**
+**UPGRADE — built by BVSC.**
 
 *Discover what is possible. Connect with people who can build with you. Participate in experiences that move you forward.*
 
