@@ -3,8 +3,6 @@
 UPGRADE is a TECHLURA student events platform. Students can browse hackathons and workshops, compare dates on a calendar and use Team Up to find people with complementary skills.
 
 [![Open the demo](https://img.shields.io/badge/Open_the_demo-26354F?style=for-the-badge&logo=netlify&logoColor=white)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
-[![Explore events](https://img.shields.io/badge/Explore_events-57418B?style=for-the-badge&logo=netlify&logoColor=white)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/explore)
-[![View calendar](https://img.shields.io/badge/View_calendar-1565A7?style=for-the-badge&logo=netlify&logoColor=white)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/calendar)
 
 [![UPGRADE event discovery page with sample opportunities](https://github.com/user-attachments/assets/ffb0c90e-28c6-4026-bae6-6dac031c9be0)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
 
