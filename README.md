@@ -1,25 +1,10 @@
-# UPGRADE EVENT REGISTRATION PLATFORM  🚀
+# UPGRADE | Student events and registration
 
-### Discover opportunities. Build connections. Turn participation into progress.
+UPGRADE is a TECHLURA platform for discovering events, finding teammates by skill and building a personal schedule. The public demo uses sample listings. Confirm dates and registration details with the organizer.
 
-**A student events and opportunities platform by TECHLURA.**
-### Discover opportunities. Build connections. Turn participation into progress.
+[Explore the event platform](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
 
-**A student events and opportunities platform by TECHLURA.**
-
-Every student deserves access to opportunities that can shape their future, regardless of their institution, academic background, location, or existing network.
-
-UPGRADE is being built to bridge the gap between students and opportunities by bringing colleges, universities, companies, and event organizers into one connected digital ecosystem.
-
-From hackathons, technical workshops, competitions, and seminars to collaborative learning and professional networking, UPGRADE aims to transform how students discover opportunities, build teams, develop skills, and showcase their achievements.
-
-Our vision goes beyond event discovery. We are building an ecosystem where curiosity leads to participation, participation leads to experience, and experience leads to meaningful growth.
-
-**One platform. Multiple disciplines. Limitless opportunities.**
-
-[![Explore UPGRADE](https://img.shields.io/badge/🚀_EXPLORE_UPGRADE-LIVE_DEMO-gold?style=for-the-badge)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
-
-> Less scrolling, more doing.
+[![UPGRADE event discovery page with sample opportunities](https://github.com/user-attachments/assets/ffb0c90e-28c6-4026-bae6-6dac031c9be0)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
 
 UPGRADE is a student-centric platform designed to bring educational, technical, professional and extracurricular opportunities into one organized ecosystem. It connects students with events published by colleges, universities, companies and authorized organizers, and helps them discover, plan, collaborate and participate without relying on scattered announcements.
 
